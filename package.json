@@ -1,0 +1,9 @@
+{
+  "name": "cloud-lab2-cicd",
+  "version": "1.0.0",
+  "description": "LAB 2 - CI/CD Pipeline deploy lên Vercel",
+  "scripts": {
+    "test": "echo \"No tests specified\"",
+    "build": "echo \"Build completed\""
+  }
+}
